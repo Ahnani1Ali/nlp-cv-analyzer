@@ -1,0 +1,25 @@
+# ═══════════════════════════════════════════
+#  CV Screener — Dependencies
+# ═══════════════════════════════════════════
+
+# Core NLP — BERT multilingue
+sentence-transformers>=2.2.0
+transformers>=4.30.0
+torch>=2.0.0
+
+# Extraction de documents
+pdfplumber>=0.9.0
+PyPDF2>=3.0.0
+python-docx>=0.8.11
+
+# OCR (optionnel — nécessite Tesseract installé)
+pytesseract>=0.3.10
+Pillow>=9.0.0
+pdf2image>=1.16.0
+
+# Détection de langue
+langdetect>=1.0.9
+
+# Utilitaires
+numpy>=1.24.0
+tqdm>=4.65.0
